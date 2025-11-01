@@ -8,3 +8,9 @@
 * [11월](https://github.com/avocado-kim/woowa-youth-6th/wiki/11%EC%9B%94)
 * [12월](https://github.com/avocado-kim/woowa-youth-6th/wiki/12%EC%9B%94)
 </details>
+
+<details>
+  <summary><strong> 📁 2. 활동 기록</strong></summary>
+
+* [OT](https://github.com/avocado-kim/woowa-youth-6th/wiki/OT)
+</details>

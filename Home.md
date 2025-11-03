@@ -49,7 +49,18 @@
       <td align="center"><b>초이</b></td>
       <td align="center"><b>콩떡아</b></td>
       <td align="center"><b>팬시</b></td>
-      <td align="center"><b>Macbook_dev</b></td>
   </tr>
+  <tr>
+      <td align="center">
+         <a href="https://github.com/avocado-kim">
+            <img src="https://avatars.githubusercontent.com/u/19161176" width="130px;" alt="">
+         </a>
+      </td>
+   </tr>
+   <tr>
+      <td align="center">
+         <a href="https://github.com/loop-study"><b>Macbook_dev</b></a>
+      </td>
+   </tr>
 </table>
 

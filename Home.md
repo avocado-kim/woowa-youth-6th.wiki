@@ -52,7 +52,7 @@
   </tr>
   <tr>
       <td align="center">
-         <a href="https://github.com/avocado-kim">
+         <a href="https://github.com/loop-study">
             <img src="https://avatars.githubusercontent.com/u/19161176" width="130px;" alt="">
          </a>
       </td>
